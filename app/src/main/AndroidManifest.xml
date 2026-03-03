@@ -27,7 +27,7 @@
         </activity>
 
         <receiver
-            android:name="com.example.psicoguardia.ui.theme.CallReceiver"
+            android:name="com.example.psicoguardia.receiver.CallReceiver"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.PHONE_STATE"/>
